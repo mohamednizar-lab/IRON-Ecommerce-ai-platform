@@ -2,9 +2,9 @@
 
 IRONA is a production-oriented e-commerce platform for bags and fashion accessories. The repository contains:
 
-- `C:\Users\Mohamed Nizar\Downloads\project1.2\irona 3`: React + Vite storefront and admin UI
-- `C:\Users\Mohamed Nizar\Downloads\project1.2\باك\SmartEcommerceAPI-master`: ASP.NET Core 8 API with business and data layers
-- `C:\Users\Mohamed Nizar\Downloads\project1.2\ai-service`: FastAPI local AI foundation service with placeholder recommendations, visual search, and chat routes
+- `frontend/`: React + Vite storefront and admin UI
+- `backend/`: ASP.NET Core 8 API with business and data layers
+- `ai-service/`: FastAPI local AI foundation service with placeholder recommendations, visual search, and chat routes
 
 ## Architecture
 
@@ -35,22 +35,22 @@ IRONA is a production-oriented e-commerce platform for bags and fashion accessor
 
 ### Frontend
 
-1. Open `C:\Users\Mohamed Nizar\Downloads\project1.2\irona 3`
+1. Open `frontend/`
 2. Copy `.env.example` to `.env`
 3. Install dependencies with `npm install`
 4. Start development with `npm run dev`
 
 ### Backend
 
-1. Open `C:\Users\Mohamed Nizar\Downloads\project1.2\باك\SmartEcommerceAPI-master`
-2. Copy `SmartE_Commerce\.env.example` values into your hosting environment or local user secrets
+1. Open `backend/`
+2. Copy `SmartE_Commerce/.env.example` values into your hosting environment or local user secrets
 3. Ensure SQL Server is available and `ConnectionStrings__con` points to the target database
 4. Apply EF Core migrations
 5. Start the API with your normal `dotnet run` or published deployment command
 
 ### Local AI Service
 
-1. Open `C:\Users\Mohamed Nizar\Downloads\project1.2\ai-service`
+1. Open `ai-service/`
 2. Copy `.env.example` to `.env` if you want to override defaults
 3. Install dependencies with `pip install -r requirements.txt`
 4. Start the service with `uvicorn app.main:app --reload --host 127.0.0.1 --port 8000`
@@ -59,10 +59,10 @@ IRONA is a production-oriented e-commerce platform for bags and fashion accessor
 
 Use these example files as the source of truth:
 
-- Root combined reference: `C:\Users\Mohamed Nizar\Downloads\project1.2\.env.example`
-- Frontend: `C:\Users\Mohamed Nizar\Downloads\project1.2\irona 3\.env.example`
-- Backend: `C:\Users\Mohamed Nizar\Downloads\project1.2\باك\SmartEcommerceAPI-master\SmartE_Commerce\.env.example`
-- AI service: `C:\Users\Mohamed Nizar\Downloads\project1.2\ai-service\.env.example`
+- Root combined reference: `.env.example`
+- Frontend: `frontend/.env.example`
+- Backend: `backend/SmartE_Commerce/.env.example`
+- AI service: `ai-service/.env.example`
 
 ## Database and Migrations
 
@@ -80,7 +80,7 @@ dotnet ef database update --project SmartE_Commerce_Data --startup-project Smart
 
 ## Deployment
 
-See `C:\Users\Mohamed Nizar\Downloads\project1.2\DEPLOYMENT.md` for:
+See `DEPLOYMENT.md` for:
 
 - reverse proxy guidance
 - secure cookie requirements
